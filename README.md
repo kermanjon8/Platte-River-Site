@@ -2,86 +2,66 @@
 
 Live site: **platterivermarketing.com** (kearneyinsider.com forwards here)
 
-Static site. No build step. Editing a file here auto-deploys to Netlify in about a minute.
+Static site, no build step. Editing a file here deploys to Netlify in about a minute.
 Every commit uses Netlify credits, so batch changes into one commit when you can.
+
+## The two files you edit
+
+| File | What it controls |
+|---|---|
+| `data/rounds.js` | The card you're booking now, categories already taken, and every past card. Feeds the homepage, the mailer page, and past cards. |
+| `data/board.js` | Online Board ads and deals, together in one place |
+
+Each has instructions at the top.
+
+### When you start booking a new card
+In `data/rounds.js`, change `label` (for example `"March 2027"`). As categories sell, add them:
+
+```js
+taken: ["Roofing", "Real estate"]
+```
+
+The category checker then tells people that spot is gone. Leave it empty and the checker
+tells people to text you.
+
+### After a card mails
+1. Upload both sides to `rounds/` as `round-8-front.jpg` and `round-8-back.jpg`.
+2. In `data/rounds.js`, add a block at the top of the list. There is a blank one in the notes to copy.
+3. To feature it in the big homepage picture, change the `round-7` image names in `index.html`
+   and `grand-island.html`.
+
+The counts and the "more than one card" chart update by themselves.
+
+### When you sell a board spot
+1. Export the ad from Canva at the exact size: Logo 400 x 400, Promo 800 x 400, Spotlight 1200 x 500.
+2. Upload it to `ads/`. Lowercase, no spaces: `andrew-roofing.png`
+3. In `data/board.js`, copy an ad block and fill it in. Add a deal in the same file if they have one.
+
+Ads and deals come down by themselves after the end date.
+
+Three things that break it: a missing slash at the start of `/ads/...`, a missing comma after `}`,
+and dates that aren't `YYYY-MM-DD`.
 
 ## The pages
 
-| File | Address | What it is |
-|---|---|---|
-| `index.html` | `/` | Homepage: all five services |
-| `kearney-insider.html` | `/kearney-insider` | The printed mailer |
-| `rounds.html` | `/rounds` | Past rounds of the mailer |
-| `board.html` | `/board` | The Online Board. **Advertisers are added here.** |
-| `deals.html` | `/deals` | Deals from board advertisers |
-| `mailers.html` | `/mailers` | Solo and semi-solo mailers |
-| `websites.html` | `/websites` | Website design |
-| `marketing.html` | `/marketing` | Ads management and design work |
-| `claim.html` | `/claim` | The contact form |
-| `thanks.html` | `/thanks` | Page people land on after submitting the form |
-| `site.css` | | Shared styles: top menu, footer, and the newer pages |
-| `_redirects` | | Forwards kearneyinsider.com to platterivermarketing.com |
-| `ads/` | | Online Board ad images |
-| `rounds/` | | Photos of each mailed card |
-| `examples/` | | Semi-solo card images shown on the mailers page |
+`index` home, `kearney-insider` mailer, `rounds` past cards, `grand-island` first Grand Island card,
+`mailers` solo and semi-solo, `board` and `deals`, `websites`, `marketing`, `about`, `claim` contact form,
+`thanks` after the form, `404` page not found. `site.css` is the look, `site.js` is the behavior.
 
 ## Things not to change
 
 - **The form name `claim-a-spot` in `claim.html`.** The Netlify email notification is tied to it.
-- **The top menu and footer** are repeated in every page. If you change a link in one, change it in all ten.
-- **Tracking code** (Google tag and Meta Pixel) sits just before `</head>` on every page. `thanks.html` also fires the Lead event.
+- **The top menu and footer** repeat on every page. Change a link in one, change it in all of them.
+- **Tracking code** (Google tag and Meta Pixel) sits just before `</head>` on every page.
 
----
+## Leads and tracking
 
-## Adding an Online Board advertiser
+- The form sends name and phone to Netlify at step 2 (Stage: "Contact saved"). If the person adds
+  details, a second, fuller copy follows (Stage: "Complete"). So one lead can mean two emails.
+- The Meta Pixel `Lead` event fires once per visit, when the contact info is saved.
+- Google Analytics gets `generate_lead`, `call_click` and `text_click`. The pixel gets `Contact`
+  for taps on your phone number.
 
-### 1. Size the image in Canva and export as PNG
+## Changing board prices
 
-| Tier | Exact pixels | Price |
-|---|---|---|
-| Logo | 400 × 400 | $25/mo |
-| Promo | 800 × 400 | $50/mo |
-| Spotlight | 1200 × 500 | $100/mo |
-
-Exact dimensions. Off-spec images get cropped.
-
-### 2. Upload the image
-Open the `ads` folder, then **Add file**, **Upload files**, commit.
-Filename rules: lowercase, no spaces, use hyphens. `andrew-roofing.png`
-
-### 3. Add them to `board.html`
-Open `board.html`, click the pencil, find `const ADS = [`, and add a block:
-
-```js
-{
-  tier:  "promo",
-  name:  "Andrew's Roofing",
-  img:   "/ads/andrew-roofing.png",
-  link:  "https://andrewsroofing.com",
-  start: "2026-11-15",
-  end:   "2026-12-15"
-},
-```
-
-Three things that break it:
-- Image path needs the leading slash: `/ads/...`
-- Comma after the closing `}`
-- Dates must be `YYYY-MM-DD`
-
-### 4. Add their deal (optional)
-Open `deals.html`, find `const DEALS = [`, and add a block. Set `ends` to the same
-date as the ad's `end` so both drop off together.
-
-## Other jobs
-
-- **Renew someone:** change their `end` date in `board.html` (and `ends` in `deals.html`).
-- **Pull someone early:** delete their block, or set the end date to yesterday.
-- **Ads expire on their own.** Past the end date the spot goes back to "available."
-- **Change how many open spots show:** edit `OPEN_SLOTS` in `board.html`.
-- **Change board prices:** three places. The tier cards and the `PRICE` list in `board.html`, and the size cards in `claim.html`.
-- **Add a mailed round:** upload both card photos to `rounds/`, then add a block at the top of `ROUNDS` in `rounds.html`. To feature it on the mailer page, change the two image paths in `kearney-insider.html`.
-- **Show a finished client website:** add a block to `WORK` at the bottom of `websites.html`. The section appears once the list has an entry.
-
-## Checking clicks
-
-Google Analytics counts clicks out to advertisers: Reports, Engagement, Events, the `click` event.
+Three places: `PRICE` in `data/board.js`, the size cards in `board.html`, and the sizes in `claim.html`.

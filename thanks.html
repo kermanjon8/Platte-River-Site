@@ -5,45 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Request received | Platte River Marketing</title>
 <meta name="robots" content="noindex">
+<meta name="theme-color" content="#092A34">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/anton.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/site.css">
+<script>document.documentElement.className="js"</script>
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Libre+Franklin:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
-<style>
-:root{
-  --river:#0E3A46; --river-ink:#072027;
-  --wheat:#E4A33A; --wheat-soft:#F3D08A;
-  --paper:#F4F1E9;
-  --f-display:"Anton",Impact,sans-serif;
-  --f-body:"Libre Franklin",system-ui,sans-serif;
-}
-*{box-sizing:border-box}
-body{
-  margin:0;font-family:var(--f-body);background:var(--river);color:var(--paper);
-  min-height:100vh;display:flex;flex-direction:column;justify-content:center;
-  line-height:1.6;-webkit-font-smoothing:antialiased;
-}
-.wrap{max-width:620px;margin:0 auto;padding:56px 24px;text-align:center}
-.mark{
-  width:74px;height:74px;margin:0 auto 26px;border-radius:50%;
-  border:2.5px dashed var(--wheat-soft);display:flex;align-items:center;justify-content:center;
-}
-.mark svg{width:34px;height:34px;stroke:var(--wheat);fill:none;stroke-width:2.6;
-  stroke-linecap:round;stroke-linejoin:round}
-h1{font-family:var(--f-display);text-transform:uppercase;line-height:.96;
-  font-size:clamp(2.1rem,7vw,3.3rem);margin:0 0 16px}
-h1 em{font-style:normal;color:var(--wheat)}
-p{color:rgba(244,241,233,.86);margin:0 auto 14px;max-width:46ch;font-size:1.04rem}
-.contact{margin-top:26px;font-size:.95rem;color:rgba(244,241,233,.7)}
-.contact a{color:var(--wheat-soft);font-weight:600;text-decoration:none}
-.contact a:hover{color:var(--wheat)}
-.btn{
-  display:inline-block;margin-top:30px;background:var(--wheat);color:var(--river-ink);
-  font-weight:800;padding:13px 24px;border-radius:2px;text-decoration:none;
-}
-.btn:hover{background:var(--wheat-soft)}
-</style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-0B7E23MN36"></script>
 <script>
@@ -70,29 +39,75 @@ fbq('track', 'PageView');
 src="https://www.facebook.com/tr?id=1459053552757348&ev=PageView&noscript=1"
 /></noscript>
 <!-- End Meta Pixel Code -->
-<!-- claim form completed -->
-<script>fbq('track', 'Lead');</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to the page</a>
+<!-- ============ TOP MENU (same on every page) ============ -->
+<header class="top">
   <div class="wrap">
-    <div class="mark" aria-hidden="true">
-      <svg viewBox="0 0 24 24"><path d="M4 12.5l5.5 5.5L20 6.5"/></svg>
-    </div>
-
-    <h1>Got it. <em>Talk soon.</em></h1>
-
-    <p>Your request is in. I'll reach out within a business day to talk through
-       what you need.</p>
-    <p>If you uploaded a file, I have that too. Nothing is owed until we've talked
-       and you've said yes.</p>
-
-    <p class="contact">
-      Need me sooner?<br>
-      <a href="tel:19083704160">908-370-4160</a> &nbsp;·&nbsp;
-      <a href="mailto:jonathan@platterivermarketing.com">jonathan@platterivermarketing.com</a>
-    </p>
-
-    <a class="btn" href="/">Back to the homepage</a>
+    <a class="brand" href="/">Platte River Marketing</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav class="menu" id="menu" aria-label="Main">
+      <a href="/kearney-insider">The Kearney Insider</a>
+      <a href="/board">Online Board</a>
+      <a href="/mailers">Solo Mailers</a>
+      <a href="/websites">Websites</a>
+      <a href="/marketing">Ads and Design</a>
+      <a href="/about">About</a>
+      <a class="btn go" href="/claim">Contact</a>
+    </nav>
   </div>
+</header>
+
+<main id="main">
+<section class="open river" id="thanks-page">
+  <svg class="braid" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true" stroke-width="2.5"><path d="M-20 420C160 340 260 470 430 400S700 300 860 370s240 60 380-20M-20 440C140 480 300 520 450 440S690 420 850 400s260 90 390 10M-20 410C120 300 270 330 420 380S720 460 880 340s220-60 360 0M-20 460C200 560 320 430 470 470S760 540 900 440s210 40 340 30M-20 400C180 240 330 280 470 350S740 230 900 310s200-90 340-40"/><path stroke-width="9" d="M-20 430C150 410 280 500 440 420S690 350 855 385s250 70 385-5"/></svg>
+  <div class="wrap">
+    <h1>Got it. Talk soon.</h1>
+    <p class="lede">I'll reach out, usually within a business day, to talk through what you need. Nothing is owed until we've talked and you've said yes.</p>
+    <div class="acts"><a class="btn go" href="/rounds">Look through past cards</a><a class="btn line" href="tel:+19083704160">Call 908-370-4160</a></div>
+  </div>
+</section>
+</main>
+
+<!-- ============ FOOTER (same on every page) ============ -->
+<footer class="foot">
+  <svg class="braid" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true" stroke-width="2.5"><path d="M-20 420C160 340 260 470 430 400S700 300 860 370s240 60 380-20M-20 440C140 480 300 520 450 440S690 420 850 400s260 90 390 10M-20 410C120 300 270 330 420 380S720 460 880 340s220-60 360 0M-20 460C200 560 320 430 470 470S760 540 900 440s210 40 340 30M-20 400C180 240 330 280 470 350S740 230 900 310s200-90 340-40"/><path stroke-width="9" d="M-20 430C150 410 280 500 440 420S690 350 855 385s250 70 385-5"/></svg>
+  <div class="wrap">
+    <div class="g">
+      <div>
+        <h2>Platte River Marketing</h2>
+        <p>Local marketing for central Nebraska businesses, run by Jonathan Kerman in Kearney.</p>
+      </div>
+      <div>
+        <h3>Services</h3>
+        <ul>
+          <li><a href="/kearney-insider">The Kearney Insider (printed mailer)</a></li>
+          <li><a href="/rounds">Past cards</a></li>
+          <li><a href="/grand-island">The Grand Island Insider</a></li>
+          <li><a href="/mailers">Solo and semi-solo mailers</a></li>
+          <li><a href="/board">The Online Board</a></li>
+          <li><a href="/deals">Local deals</a></li>
+          <li><a href="/websites">Website design</a></li>
+          <li><a href="/marketing">Ads and design</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Reach me</h3>
+        <ul>
+          <li><a href="tel:+19083704160">908-370-4160</a> (call or text)</li>
+          <li><a href="mailto:jonathan@platterivermarketing.com">jonathan@platterivermarketing.com</a></li>
+          <li><a href="/claim">Send me a note</a></li>
+          <li><a href="https://www.facebook.com/share/1GYTginALE/" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="/about">About me</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="legal">&copy; <span data-year>2026</span> Platte River Marketing, LLC. Kearney, Nebraska.</p>
+  </div>
+</footer>
+<nav class="thumb" aria-label="Quick contact"><a href="tel:+19083704160">Call</a><a href="sms:+19083704160">Text</a><a href="/claim">Send a note</a></nav>
+
+<script src="/site.js"></script>
 </body>
 </html>

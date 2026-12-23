@@ -3,160 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Past Rounds | The Kearney Insider</title>
-<meta name="description" content="Every round of The Kearney Insider and the local businesses that ran in it.">
-
-<!-- ===== favicon ===== -->
-<link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
-
-<!-- ===== social share preview (Facebook, iMessage, LinkedIn, etc.) ===== -->
+<title>Past Cards | The Kearney Insider</title>
+<meta name="description" content="Past Kearney Insider postcards, both sides, and the local businesses that ran on each one.">
+<link rel="canonical" href="https://platterivermarketing.com/rounds">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Platte River Marketing">
-<meta property="og:title" content="Past Rounds | The Kearney Insider">
-<meta property="og:description" content="Every round of The Kearney Insider and the local businesses that ran in it.">
+<meta property="og:title" content="Past Cards | The Kearney Insider">
+<meta property="og:description" content="Past Kearney Insider postcards, both sides, and the local businesses that ran on each one.">
 <meta property="og:url" content="https://platterivermarketing.com/rounds">
 <meta property="og:image" content="https://platterivermarketing.com/og-kearney-insider.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="The Kearney Insider, from Platte River Marketing">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Past Rounds | The Kearney Insider">
-<meta name="twitter:description" content="Every round of The Kearney Insider and the local businesses that ran in it.">
-<meta name="twitter:image" content="https://platterivermarketing.com/og-kearney-insider.png">
-<meta name="theme-color" content="#0E3A46">
-<link rel="canonical" href="https://platterivermarketing.com/rounds">
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Libre+Franklin:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
+<meta name="theme-color" content="#092A34">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/anton.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/site.css">
-<style>
-:root{
-  --river:#0E3A46; --river-deep:#0A2A33; --river-ink:#072027;
-  --wheat:#E4A33A; --wheat-soft:#F3D08A;
-  --paper:#F4F1E9; --card:#FBF9F3;
-  --ink:#17201F; --ink-soft:#52605E;
-  --line:rgba(14,58,70,.16); --line-strong:rgba(14,58,70,.32);
-  --shadow:0 1px 0 rgba(14,58,70,.06), 0 12px 30px -18px rgba(7,32,39,.45);
-  --f-display:"Anton",Impact,sans-serif;
-  --f-body:"Libre Franklin",system-ui,sans-serif;
-  --wrap:1060px;
-}
-*{box-sizing:border-box}
-body{margin:0;font-family:var(--f-body);color:var(--ink);background:var(--paper);
-  line-height:1.55;-webkit-font-smoothing:antialiased}
-img{max-width:100%;display:block}
-a{color:inherit}
-.wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+<script>document.documentElement.className="js"</script>
 
-/* ---------- nav ---------- */
-.nav{background:var(--river-ink);border-bottom:1px solid rgba(244,241,233,.12)}
-.nav .wrap{display:flex;align-items:center;gap:26px;padding-top:13px;padding-bottom:13px;flex-wrap:wrap}
-.nav a{color:rgba(244,241,233,.72);text-decoration:none;font-size:.82rem;font-weight:700;
-  letter-spacing:.13em;text-transform:uppercase}
-.nav a:hover{color:var(--wheat)}
-.nav a.on{color:var(--wheat)}
-.nav .sp{margin-left:auto}
-
-/* ---------- header ---------- */
-.top{background:var(--river);color:var(--paper);padding:34px 0 42px}
-.top .kicker{font-size:.72rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--wheat-soft)}
-.top h1{font-family:var(--f-display);text-transform:uppercase;line-height:.95;
-  font-size:clamp(2.1rem,6vw,3.6rem);margin:.15em 0 14px}
-.top h1 em{font-style:normal;color:var(--wheat)}
-.top p{color:rgba(244,241,233,.86);margin:0;max-width:58ch;font-size:1.04rem}
-
-/* ---------- rounds ---------- */
-.rounds{padding:44px 0 20px}
-.round{
-  background:var(--card);border:1px solid var(--line);border-radius:4px;
-  box-shadow:var(--shadow);overflow:hidden;margin-bottom:26px;
-}
-.round-head{
-  display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;
-  padding:20px 24px;border-bottom:2px dashed var(--line-strong);
-}
-.round-num{font-family:var(--f-display);text-transform:uppercase;font-size:1.9rem;
-  color:var(--river-deep);line-height:1}
-.round-date{font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;
-  color:var(--ink-soft)}
-.round-reach{
-  margin-left:auto;background:var(--river);color:var(--paper);
-  font-size:.72rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;
-  padding:6px 11px;border-radius:2px;
-}
-.round-body{padding:22px 24px 24px}
-
-.cards{display:grid;gap:14px;margin-bottom:24px}
-.side{border:1px solid var(--line-strong);border-radius:3px;overflow:hidden;background:#fff;
-  display:block;text-decoration:none;position:relative}
-.side img{width:100%}
-.side .lbl{
-  position:absolute;top:9px;left:9px;background:var(--river);color:var(--paper);
-  font-size:.62rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;
-  padding:5px 9px;border-radius:2px;
-}
-.side .zoom{
-  position:absolute;bottom:9px;right:9px;background:rgba(7,32,39,.86);color:var(--paper);
-  font-size:.68rem;font-weight:700;letter-spacing:.06em;padding:5px 10px;border-radius:2px;
-  opacity:0;transition:opacity .15s;
-}
-.side:hover .zoom{opacity:1}
-.side:focus-visible{outline:3px solid var(--wheat);outline-offset:2px}
-
-.adv h3{
-  font-size:.72rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;
-  color:var(--river);margin:0 0 12px;padding-top:18px;border-top:2px dashed var(--line-strong);
-}
-.adv ul{list-style:none;margin:0;padding:0;
-  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 26px}
-.adv li{
-  display:flex;justify-content:space-between;gap:12px;align-items:baseline;
-  padding:8px 0;border-bottom:1px solid var(--line);
-}
-.adv .biz{font-weight:700;color:var(--river-deep);font-size:.95rem}
-.adv .cat{font-size:.72rem;color:var(--ink-soft);text-transform:uppercase;
-  letter-spacing:.06em;font-weight:700;text-align:right;flex:0 0 auto}
-
-.empty{
-  border:1px dashed var(--line-strong);border-radius:3px;padding:26px;text-align:center;
-  color:var(--ink-soft);font-size:.92rem;
-  background:repeating-linear-gradient(135deg, rgba(14,58,70,.03) 0 12px, transparent 12px 24px);
-}
-
-/* ---------- cta ---------- */
-.cta{background:var(--river-deep);color:var(--paper);padding:48px 0;margin-top:22px}
-.cta h2{font-family:var(--f-display);text-transform:uppercase;font-size:clamp(1.7rem,4.4vw,2.6rem);
-  line-height:.98;margin:0 0 12px}
-.cta h2 em{font-style:normal;color:var(--wheat)}
-.cta p{color:rgba(244,241,233,.85);max-width:56ch;margin:0 0 22px}
-.btn{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:.98rem;
-  padding:13px 22px;border-radius:2px;text-decoration:none;border:2px solid transparent}
-.btn-primary{background:var(--wheat);color:var(--river-ink)}
-.btn-primary:hover{background:var(--wheat-soft)}
-.btn-ghost{border-color:rgba(244,241,233,.5);color:var(--paper);margin-left:10px}
-.btn-ghost:hover{border-color:var(--wheat);color:var(--wheat)}
-
-/* ---------- footer ---------- */
-.foot{background:var(--river-ink);color:rgba(244,241,233,.72);padding:30px 0;font-size:.88rem}
-.foot a{color:var(--wheat-soft);text-decoration:none;font-weight:600}
-.foot a:hover{color:var(--wheat)}
-
-@media (max-width:760px){
-  .adv ul{grid-template-columns:1fr}
-  .round-reach{margin-left:0}
-  .btn-ghost{margin-left:0;margin-top:10px}
-  /* on a phone the cards are too dense to read inline, so make the
-     tap-to-enlarge affordance permanently visible instead of hover-only */
-  .side .zoom{opacity:1;font-size:.64rem;padding:4px 8px;bottom:7px;right:7px}
-  .side .lbl{font-size:.56rem;padding:4px 7px;top:7px;left:7px}
-}
-@media (prefers-reduced-motion:reduce){*{transition:none!important}}
-</style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-0B7E23MN36"></script>
 <script>
@@ -185,295 +52,90 @@ src="https://www.facebook.com/tr?id=1459053552757348&ev=PageView&noscript=1"
 <!-- End Meta Pixel Code -->
 </head>
 <body>
-
-<!-- ============ TOP NAVIGATION (same on every page) ============ -->
-<header class="topnav">
-  <div class="tn-wrap">
-    <a class="tn-brand" href="/">Platte River <span>Marketing</span></a>
-    <input type="checkbox" id="tn-toggle" class="tn-toggle" aria-label="Show the menu">
-    <label for="tn-toggle" class="tn-btn">Menu</label>
-    <nav class="tn-links" aria-label="Main">
-      <a href="/kearney-insider" aria-current="page">The Kearney Insider</a>
+<a class="skip" href="#main">Skip to the page</a>
+<!-- ============ TOP MENU (same on every page) ============ -->
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/">Platte River Marketing</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav class="menu" id="menu" aria-label="Main">
+      <a href="/kearney-insider" aria-current=page>The Kearney Insider</a>
       <a href="/board">Online Board</a>
       <a href="/mailers">Solo Mailers</a>
       <a href="/websites">Websites</a>
       <a href="/marketing">Ads and Design</a>
-      <a class="tn-cta" href="/claim">Contact</a>
+      <a href="/about">About</a>
+      <a class="btn go" href="/claim">Contact</a>
     </nav>
   </div>
 </header>
-<div class="subnav">
-  <div class="tn-wrap">
-    <span class="sn-name">The Kearney Insider</span>
-    <a href="/kearney-insider">The mailer</a>
-    <a href="/rounds" aria-current="page">Past rounds</a>
-    <a href="/claim?service=insider">Ask about the next round</a>
-  </div>
-</div>
-
-<header class="top">
+<nav class="sub" aria-label="The Kearney Insider"><div class="wrap"><a href="/kearney-insider">The mailer</a><a href="/rounds" aria-current=page>Past cards</a><a href="/grand-island">Grand Island</a><a href="/claim?service=insider">Ask about a spot</a></div></nav>
+<main id="main">
+<section class="open river">
+  <svg class="braid" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true" stroke-width="2.5"><path d="M-20 420C160 340 260 470 430 400S700 300 860 370s240 60 380-20M-20 440C140 480 300 520 450 440S690 420 850 400s260 90 390 10M-20 410C120 300 270 330 420 380S720 460 880 340s220-60 360 0M-20 460C200 560 320 430 470 470S760 540 900 440s210 40 340 30M-20 400C180 240 330 280 470 350S740 230 900 310s200-90 340-40"/><path stroke-width="9" d="M-20 430C150 410 280 500 440 420S690 350 855 385s250 70 385-5"/></svg>
   <div class="wrap">
-    <span class="kicker">The archive</span>
-    <h1>Every round, <em>every business.</em></h1>
-    <p>The Kearney Insider mails to 3,000 homes in Kearney. Here's every round I've
-       sent and the local businesses that ran in it. One business per category, every time.</p>
-  </div>
-</header>
-
-<main class="rounds">
-  <div class="wrap" id="rounds"><!-- rendered below --></div>
-</main>
-
-<section class="cta">
-  <div class="wrap">
-    <h2>Want the next one? <em>Categories go fast.</em></h2>
-    <p>Only one business per category runs in each mailing. Once a category is taken
-       for a round, that's it until the next one.</p>
-    <a class="btn btn-primary" href="/claim?service=insider">Get on the next round</a>
-    <a class="btn btn-ghost" href="tel:19083704160">Call 908-370-4160</a>
+    <h1>Past cards, and everyone on them</h1>
+    <p class="lede">Each card went to 3,000 Kearney homes, with one business per category. Tap a side to see it full size.</p>
+    <nav class="jump" id="jump" aria-label="Jump to a card"><a href="#round-7">December 2026</a><a href="#round-6">November 2026</a><a href="#round-5">October 2026</a><a href="#round-4">September 2026</a><a href="#round-3">August 2026</a><a href="#round-2">Round 2</a><a href="#round-1">Round 1</a></nav>
   </div>
 </section>
+<!-- Filled in from data/rounds.js. The copy below is there so Google can read the names. -->
+<div id="rounds">
+<section class="round" id="round-7"><div class="wrap"><div class="round-top"><h2>December 2026</h2><span>Round 7, mailed to 3,000 homes</span></div><div class="cards"><figure><button type="button" data-big="/rounds/round-7-front.jpg" data-name="Round 7, front"><img src="/rounds/round-7-front-900.webp" onerror="this.onerror=null;this.src='/rounds/round-7-front.jpg'" width="900" height="495" loading="lazy" alt="The Kearney Insider, Round 7, front"></button></figure><figure><button type="button" data-big="/rounds/round-7-back.jpg" data-name="Round 7, address side"><img src="/rounds/round-7-back-900.webp" onerror="this.onerror=null;this.src='/rounds/round-7-back.jpg'" width="900" height="495" loading="lazy" alt="The Kearney Insider, Round 7, address side"></button></figure></div><ul class="names"><li><b>Sunny Salon</b><span>Nail Salon</span></li><li><b>Buffalo Wild Wings</b><span>Restaurant</span></li><li><b>Panhandle Firearms &amp; Cerakote</b><span>Firearms</span></li><li><b>Nutrishop Kearney</b><span>Supplements</span></li><li><b>Shelter Insurance</b><span>Insurance</span></li><li><b>Hidden Treasures Antiques and More</b><span>Antiques</span></li><li><b>BNB Cleaning Pros</b><span>Cleaning</span></li><li><b>Quilters Cottage</b><span>Quilting &amp; Fabric</span></li><li><b>Clean Books Business Services</b><span>Bookkeeping</span></li><li><b>Helping Hands Safe Movers</b><span>Moving</span></li><li><b>GCS Exteriors</b><span>Roofing &amp; Siding</span></li><li><b>Quantum Electric</b><span>Electrician</span></li><li><b>Yuletide Lighting Co</b><span>Lighting</span></li><li><b>Preferred Enterprise</b><span>Landscaping</span></li><li><b>Crae Mill</b><span>Cabinetry</span></li></ul></div></section>
+<section class="round" id="round-6"><div class="wrap"><div class="round-top"><h2>November 2026</h2><span>Round 6, mailed to 3,000 homes</span></div><div class="cards"><figure><button type="button" data-big="/rounds/round-6-front.jpg" data-name="Round 6, front"><img src="/rounds/round-6-front-900.webp" onerror="this.onerror=null;this.src='/rounds/round-6-front.jpg'" width="900" height="495" loading="lazy" alt="The Kearney Insider, Round 6, front"></button></figure><figure><button type="button" data-big="/rounds/round-6-back.jpg" data-name="Round 6, address side"><img src="/rounds/round-6-back-900.webp" onerror="this.onerror=null;this.src='/rounds/round-6-back.jpg'" width="900" height="495" loading="lazy" alt="The Kearney Insider, Round 6, address side"></button></figure></div><ul class="names"><li><b>Wolf Creek Remodeling</b><span>Remodeling</span></li><li><b>Clean &amp; Clear Junk Removal</b><span>Junk Removal</span></li><li><b>GCS Exteriors</b><span>Roofing &amp; Siding</span></li><li><b>Nutrishop Kearney</b><span>Supplements</span></li><li><b>Graham Stamps</b><span>Screen Printing</span></li><li><b>Midway Auto PBR Challenge</b><span>Events</span></li><li><b>Shelly's Cleaning Services</b><span>Cleaning</span></li><li><b>Melissa McCartney, Travel Advisor</b><span>Travel</span></li><li><b>Clean Books Business Services</b><span>Bookkeeping</span></li><li><b>Kearney Marketplace</b><span>Retail</span></li><li><b>Justin Huber, eXp Realty</b><span>Real Estate</span></li><li><b>New Wave Concrete</b><span>Concrete</span></li><li><b>Yuletide Lighting Co</b><span>Lighting</span></li><li><b>Crae Mill</b><span>Cabinetry</span></li><li><b>Donovan Industries</b><span>Insurance</span></li></ul></div></section>
+<section class="round" id="round-5"><div class="wrap"><div class="round-top"><h2>October 2026</h2><span>Round 5, mailed to 3,000 homes</span></div><div class="cards"><figure><button type="button" data-big="/rounds/round-5-front.jpg" data-name="Round 5, front"><img src="/rounds/round-5-front-900.webp" onerror="this.onerror=null;this.src='/rounds/round-5-front.jpg'" width="900" height="495" loading="lazy" alt="The Kearney Insider, Round 5, front"></button></figure><figure><button type="button" data-big="/rounds/round-5-back.jpg" data-name="Round 5, address side"><img src="/rounds/round-5-back-900.webp" onerror="this.onerror=null;this.src='/rounds/round-5-back.jpg'" width="900" height="495" loading="lazy" alt="The Kearney Insider, Round 5, address side"></button></figure></div><ul class="names"><li><b>New Wave Concrete</b><span>Concrete</span></li><li><b>Heartland Refrigeration &amp; Service</b><span>HVAC &amp; Refrigeration</span></li><li><b>Melissa McCartney, Travel Advisor</b><span>Travel</span></li><li><b>Crae Mill</b><span>Cabinetry</span></li><li><b>Cornhusker Pest Defense</b><span>Pest Control</span></li><li><b>SMS Sort My Stuff</b><span>Estate Sales</span></li><li><b>Eswin's Roofing</b><span>Roofing</span></li><li><b>The Wellness Wardrobe</b><span>Activewear &amp; Wellness</span></li><li><b>Kearney Marketplace</b><span>Retail</span></li><li><b>Mach 1 Realty</b><span>Real Estate</span></li><li><b>The Childbirth Circle</b><span>Doula Services</span></li><li><b>Yuletide Lighting Co</b><span>Lighting</span></li><li><b>Keller Island</b><span>Lodging</span></li><li><b>Graham Stamps</b><span>Screen Printing</span></li></ul></div></section>
+<section class="round" id="round-4"><div class="wrap"><div class="round-top"><h2>September 2026</h2><span>Round 4, mailed to 3,000 homes</span></div><div class="cards"><figure><button type="button" data-big="/rounds/round-4-front.jpg" data-name="Round 4, front"><img src="/rounds/round-4-front-900.webp" onerror="this.onerror=null;this.src='/rounds/round-4-front.jpg'" width="900" height="495" loading="lazy" alt="The Kearney Insider, Round 4, front"></button></figure><figure><button type="button" data-big="/rounds/round-4-back.jpg" data-name="Round 4, address side"><img src="/rounds/round-4-back-900.webp" onerror="this.onerror=null;this.src='/rounds/round-4-back.jpg'" width="900" height="495" loading="lazy" alt="The Kearney Insider, Round 4, address side"></button></figure></div><ul class="names"><li><b>Cornhusker Pest Defense</b><span>Pest Control</span></li><li><b>Russell's Handyman Service</b><span>Handyman</span></li><li><b>Get Baked Bakery</b><span>Bakery</span></li><li><b>Mach 1 Realty</b><span>Real Estate</span></li><li><b>Heidi Farrell Coaching</b><span>Life Coaching</span></li><li><b>Yuletide Lighting Co</b><span>Lighting</span></li><li><b>Ready Roofer</b><span>Roofing</span></li><li><b>Moxie Gala</b><span>Events</span></li><li><b>4 States Towing</b><span>Towing</span></li><li><b>Johnson Landscape</b><span>Landscaping</span></li><li><b>Kearney Surface Solutions</b><span>Concrete &amp; Epoxy</span></li><li><b>Simants Services</b><span>Junk Removal</span></li><li><b>Letsgowander Travels</b><span>Travel</span></li><li><b>SMS Sort My Stuff</b><span>Estate Sales</span></li><li><b>Keller Island</b><span>Lodging</span></li></ul></div></section>
+<section class="round" id="round-3"><div class="wrap"><div class="round-top"><h2>August 2026</h2><span>Round 3, mailed to 3,000 homes</span></div><div class="cards"><figure><button type="button" data-big="/rounds/round-3-front.jpg" data-name="Round 3, front"><img src="/rounds/round-3-front-900.webp" onerror="this.onerror=null;this.src='/rounds/round-3-front.jpg'" width="900" height="495" loading="lazy" alt="The Kearney Insider, Round 3, front"></button></figure><figure><button type="button" data-big="/rounds/round-3-back.jpg" data-name="Round 3, address side"><img src="/rounds/round-3-back-900.webp" onerror="this.onerror=null;this.src='/rounds/round-3-back.jpg'" width="900" height="495" loading="lazy" alt="The Kearney Insider, Round 3, address side"></button></figure></div><ul class="names"><li><b>Heidi Farrell Coaching</b><span>Life Coaching</span></li><li><b>Welcome Back Chiropractic</b><span>Chiropractic</span></li><li><b>Wessels Living History Farm</b><span>Events</span></li><li><b>Ready Roofer</b><span>Roofing</span></li><li><b>JH Lawn &amp; Services</b><span>Lawn Care</span></li><li><b>All American Sewer &amp; Drain</b><span>Septic &amp; Drain</span></li><li><b>EJ Drywall Contracting</b><span>Drywall</span></li><li><b>Mach 1 Realty</b><span>Real Estate</span></li><li><b>Nebraska Power Shine</b><span>Exterior Cleaning</span></li><li><b>Kearney Myofunctional Therapy</b><span>Therapy</span></li><li><b>4-Square Contracting</b><span>Concrete</span></li><li><b>KO Mobile Hydraulic Repair</b><span>Hydraulic Repair</span></li><li><b>Aaron's Rent to Own</b><span>Rent to Own</span></li><li><b>SMS Sort My Stuff</b><span>Estate Sales</span></li><li><b>Fanatics Sports Bar &amp; Grill</b><span>Sports Bar</span></li></ul></div></section>
+<section class="round" id="round-2"><div class="wrap"><div class="round-top"><h2>Round 2</h2><span>Mailed to 3,000 homes</span></div><div class="cards"><figure><button type="button" data-big="/rounds/round-2-front.jpg" data-name="Round 2, front"><img src="/rounds/round-2-front-900.webp" onerror="this.onerror=null;this.src='/rounds/round-2-front.jpg'" width="900" height="495" loading="lazy" alt="The Kearney Insider, Round 2, front"></button></figure><figure><button type="button" data-big="/rounds/round-2-back.jpg" data-name="Round 2, address side"><img src="/rounds/round-2-back-900.webp" onerror="this.onerror=null;this.src='/rounds/round-2-back.jpg'" width="900" height="495" loading="lazy" alt="The Kearney Insider, Round 2, address side"></button></figure></div><ul class="names"><li><b>7S Junk Removal</b><span>Junk Removal</span></li><li><b>Shelter Insurance</b><span>Insurance</span></li><li><b>Kearney Myofunctional Therapy</b><span>Therapy</span></li><li><b>Affordable Renovations</b><span>Home Renovation</span></li><li><b>4-Square Contracting</b><span>Concrete</span></li><li><b>RL Earth Moving</b><span>Excavating</span></li><li><b>308 Pest Control</b><span>Pest Control</span></li><li><b>Kearney Dog Bar</b><span>Dog Training</span></li><li><b>The Knot Shop</b><span>Food &amp; Drink</span></li><li><b>ATD Detailing Co</b><span>Auto Detailing</span></li><li><b>Best Shot Firearms</b><span>Firearms</span></li><li><b>Sayler Screenprinting</b><span>Screen Printing</span></li><li><b>DJ's Tree Trimming &amp; Removal</b><span>Tree Service</span></li><li><b>SMS Sort My Stuff</b><span>Estate Sales</span></li><li><b>Nebraska Power Shine</b><span>Exterior Cleaning</span></li></ul></div></section>
+<section class="round" id="round-1"><div class="wrap"><div class="round-top"><h2>Round 1</h2><span>Mailed to 3,000 homes</span></div><div class="cards"><figure><button type="button" data-big="/rounds/round-1-front.jpg" data-name="Round 1, front"><img src="/rounds/round-1-front-900.webp" onerror="this.onerror=null;this.src='/rounds/round-1-front.jpg'" width="900" height="495" loading="lazy" alt="The Kearney Insider, Round 1, front"></button></figure><figure><button type="button" data-big="/rounds/round-1-back.jpg" data-name="Round 1, address side"><img src="/rounds/round-1-back-900.webp" onerror="this.onerror=null;this.src='/rounds/round-1-back.jpg'" width="900" height="495" loading="lazy" alt="The Kearney Insider, Round 1, address side"></button></figure></div><ul class="names"><li><b>Kearney Marketplace</b><span>Retail</span></li><li><b>Whistlin' Wolf Bar &amp; Lounge</b><span>Bar &amp; Lounge</span></li><li><b>ASI Area Services</b><span>Sewer &amp; Drain</span></li><li><b>Indulge</b><span>Salon</span></li><li><b>Gleason Welding and Repair</b><span>Welding</span></li><li><b>The Solid Rock</b><span>Bookstore</span></li><li><b>Tuck N Store</b><span>Storage</span></li><li><b>Clear Sweep Xpress</b><span>Junk Removal</span></li><li><b>Prairie Shine Window Cleaning</b><span>Window Cleaning</span></li><li><b>Baker Renovation</b><span>Construction</span></li><li><b>Kearney Dog Bar Training</b><span>Dog Training</span></li><li><b>OTT Concrete Construction</b><span>Concrete</span></li><li><b>Precision Bookkeeping</b><span>Bookkeeping</span></li><li><b>Mapel Tree Service</b><span>Tree Service</span></li></ul></div></section></div>
+<section class="band river">
+  <div class="wrap">
+    <h2>Want to be on the next one?</h2>
+    <p class="lede">Only one business per category runs in each mailing. Once a category is taken for a round, that's it until the next one.</p>
+    <div class="acts"><a class="btn go" href="/claim?service=insider">Ask about a spot</a><a class="btn line" href="tel:+19083704160">Call 908-370-4160</a></div>
+  </div>
+</section>
+</main>
 
 <!-- ============ FOOTER (same on every page) ============ -->
-<footer class="sitefoot">
-  <div class="sf-wrap">
-    <div class="sf-cols">
+<footer class="foot">
+  <svg class="braid" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true" stroke-width="2.5"><path d="M-20 420C160 340 260 470 430 400S700 300 860 370s240 60 380-20M-20 440C140 480 300 520 450 440S690 420 850 400s260 90 390 10M-20 410C120 300 270 330 420 380S720 460 880 340s220-60 360 0M-20 460C200 560 320 430 470 470S760 540 900 440s210 40 340 30M-20 400C180 240 330 280 470 350S740 230 900 310s200-90 340-40"/><path stroke-width="9" d="M-20 430C150 410 280 500 440 420S690 350 855 385s250 70 385-5"/></svg>
+  <div class="wrap">
+    <div class="g">
       <div>
-        <div class="sf-mark">Platte River<br><span>Marketing</span></div>
+        <h2>Platte River Marketing</h2>
         <p>Local marketing for central Nebraska businesses, run by Jonathan Kerman in Kearney.</p>
       </div>
       <div>
-        <h2>Services</h2>
+        <h3>Services</h3>
         <ul>
           <li><a href="/kearney-insider">The Kearney Insider (printed mailer)</a></li>
-          <li><a href="/board">The Online Board</a></li>
+          <li><a href="/rounds">Past cards</a></li>
+          <li><a href="/grand-island">The Grand Island Insider</a></li>
           <li><a href="/mailers">Solo and semi-solo mailers</a></li>
+          <li><a href="/board">The Online Board</a></li>
+          <li><a href="/deals">Local deals</a></li>
           <li><a href="/websites">Website design</a></li>
           <li><a href="/marketing">Ads and design</a></li>
         </ul>
       </div>
       <div>
-        <h2>Reach me</h2>
+        <h3>Reach me</h3>
         <ul>
-          <li><a href="tel:19083704160">908-370-4160</a> (call or text)</li>
+          <li><a href="tel:+19083704160">908-370-4160</a> (call or text)</li>
           <li><a href="mailto:jonathan@platterivermarketing.com">jonathan@platterivermarketing.com</a></li>
           <li><a href="/claim">Send me a note</a></li>
-          <li>
-            <a class="sf-fb" href="https://www.facebook.com/share/1GYTginALE/" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.52 1.5-3.91 3.77-3.91 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.78-1.63 1.57v1.89h2.78l-.45 2.91h-2.33V22c4.78-.76 8.44-4.92 8.44-9.94z"/></svg>
-              <span>Facebook</span>
-            </a>
-          </li>
+          <li><a href="https://www.facebook.com/share/1GYTginALE/" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="/about">About me</a></li>
         </ul>
       </div>
     </div>
-    <div class="sf-legal">&copy; <span id="yr"></span> Platte River Marketing, LLC. Kearney, Nebraska.</div>
+    <p class="legal">&copy; <span data-year>2026</span> Platte River Marketing, LLC. Kearney, Nebraska.</p>
   </div>
 </footer>
-<script>(function(){var y=document.getElementById("yr");if(y)y.textContent=new Date().getFullYear();})();</script>
+<nav class="thumb" aria-label="Quick contact"><a href="tel:+19083704160">Call</a><a href="sms:+19083704160">Text</a><a href="/claim">Send a note</a></nav>
 
-
-<script>
-/* =================================================================
-   EDIT YOUR ROUNDS HERE
-   -----------------------------------------------------------------
-   Newest round goes FIRST.
-
-   number : "Round 3"
-   date   : when it mailed. Leave "" to hide.
-   reach  : "3,000 homes". Leave "" to hide the badge.
-   front  : path to one side of the card. "" to skip.
-   back   : path to the other side. "" to skip.
-   advertisers: list of { name, category }
-   ================================================================= */
-
-const ROUNDS = [
-  {
-    number: "Round 6",
-    date:   "November 2026",
-    reach:  "3,000 homes",
-    front:  "/rounds/round-6-front.jpg",
-    back:   "/rounds/round-6-back.jpg",
-    advertisers: [
-      { name: "Wolf Creek Remodeling",          category: "Remodeling" },
-      { name: "Clean & Clear Junk Removal",     category: "Junk Removal" },
-      { name: "GCS Exteriors",                  category: "Roofing & Siding" },
-      { name: "Nutrishop Kearney",              category: "Supplements" },
-      { name: "Graham Stamps",                  category: "Screen Printing" },
-      { name: "Midway Auto PBR Challenge",      category: "Events" },
-      { name: "Shelly's Cleaning Services",     category: "Cleaning" },
-      { name: "Melissa McCartney, Travel Advisor", category: "Travel" },
-      { name: "Clean Books Business Services",  category: "Bookkeeping" },
-      { name: "Kearney Marketplace",            category: "Retail" },
-      { name: "Justin Huber, eXp Realty",       category: "Real Estate" },
-      { name: "New Wave Concrete",              category: "Concrete" },
-      { name: "Yuletide Lighting Co",           category: "Lighting" },
-      { name: "Crae Mill",                      category: "Cabinetry" },
-      { name: "Donovan Industries",             category: "Insurance" }
-    ]
-  },
-  {
-    number: "Round 5",
-    date:   "October 2026",
-    reach:  "3,000 homes",
-    front:  "/rounds/round-5-front.jpg",
-    back:   "/rounds/round-5-back.jpg",
-    advertisers: [
-      { name: "New Wave Concrete",              category: "Concrete" },
-      { name: "Heartland Refrigeration & Service", category: "HVAC & Refrigeration" },
-      { name: "Melissa McCartney, Travel Advisor", category: "Travel" },
-      { name: "Crae Mill",                      category: "Cabinetry" },
-      { name: "Cornhusker Pest Defense",        category: "Pest Control" },
-      { name: "SMS Sort My Stuff",              category: "Estate Sales" },
-      { name: "Eswin's Roofing",                category: "Roofing" },
-      { name: "The Wellness Wardrobe",          category: "Activewear & Wellness" },
-      { name: "Kearney Marketplace",            category: "Retail" },
-      { name: "Mach 1 Realty",                  category: "Real Estate" },
-      { name: "The Childbirth Circle",          category: "Doula Services" },
-      { name: "Yuletide Lighting Co",           category: "Lighting" },
-      { name: "Keller Island",                  category: "Lodging" },
-      { name: "Graham Stamps",                  category: "Screen Printing" }
-    ]
-  },
-  {
-    number: "Round 4",
-    date:   "September 2026",
-    reach:  "3,000 homes",
-    front:  "/rounds/round-4-front.jpg",
-    back:   "/rounds/round-4-back.jpg",
-    advertisers: [
-      { name: "Cornhusker Pest Defense",      category: "Pest Control" },
-      { name: "Russell's Handyman Service",   category: "Handyman" },
-      { name: "Get Baked Bakery",             category: "Bakery" },
-      { name: "Mach 1 Realty",                category: "Real Estate" },
-      { name: "Heidi Farrell Coaching",       category: "Life Coaching" },
-      { name: "Yuletide Lighting Co",         category: "Lighting" },
-      { name: "Ready Roofer",                 category: "Roofing" },
-      { name: "Moxie Gala",                   category: "Events" },
-      { name: "4 States Towing",              category: "Towing" },
-      { name: "Johnson Landscape",            category: "Landscaping" },
-      { name: "Kearney Surface Solutions",    category: "Concrete & Epoxy" },
-      { name: "Simants Services",             category: "Junk Removal" },
-      { name: "Letsgowander Travels",         category: "Travel" },
-      { name: "SMS Sort My Stuff",            category: "Estate Sales" },
-      { name: "Keller Island",                category: "Lodging" }
-    ]
-  },
-  {
-    number: "Round 3",
-    date:   "August 2026",
-    reach:  "3,000 homes",
-    front:  "/rounds/round-3-front.jpg",
-    back:   "/rounds/round-3-back.jpg",
-    advertisers: [
-      { name: "Heidi Farrell Coaching",        category: "Life Coaching" },
-      { name: "Welcome Back Chiropractic",     category: "Chiropractic" },
-      { name: "Wessels Living History Farm",   category: "Events" },
-      { name: "Ready Roofer",                  category: "Roofing" },
-      { name: "JH Lawn & Services",            category: "Lawn Care" },
-      { name: "All American Sewer & Drain",    category: "Septic & Drain" },
-      { name: "EJ Drywall Contracting",        category: "Drywall" },
-      { name: "Mach 1 Realty",                 category: "Real Estate" },
-      { name: "Nebraska Power Shine",          category: "Exterior Cleaning" },
-      { name: "Kearney Myofunctional Therapy", category: "Therapy" },
-      { name: "4-Square Contracting",          category: "Concrete" },
-      { name: "KO Mobile Hydraulic Repair",    category: "Hydraulic Repair" },
-      { name: "Aaron's Rent to Own",           category: "Rent to Own" },
-      { name: "SMS Sort My Stuff",             category: "Estate Sales" },
-      { name: "Fanatics Sports Bar & Grill",   category: "Sports Bar" }
-    ]
-  },
-  {
-    number: "Round 2",
-    date:   "",
-    reach:  "3,000 homes",
-    front:  "/rounds/round-2-front.jpg",
-    back:   "/rounds/round-2-back.jpg",
-    advertisers: [
-      { name: "7S Junk Removal",               category: "Junk Removal" },
-      { name: "Shelter Insurance",             category: "Insurance" },
-      { name: "Kearney Myofunctional Therapy", category: "Therapy" },
-      { name: "Affordable Renovations",        category: "Home Renovation" },
-      { name: "4-Square Contracting",          category: "Concrete" },
-      { name: "RL Earth Moving",               category: "Excavating" },
-      { name: "308 Pest Control",              category: "Pest Control" },
-      { name: "Kearney Dog Bar",               category: "Dog Training" },
-      { name: "The Knot Shop",                 category: "Food & Drink" },
-      { name: "ATD Detailing Co",              category: "Auto Detailing" },
-      { name: "Best Shot Firearms",            category: "Firearms" },
-      { name: "Sayler Screenprinting",         category: "Screen Printing" },
-      { name: "DJ's Tree Trimming & Removal",  category: "Tree Service" },
-      { name: "SMS Sort My Stuff",             category: "Estate Sales" },
-      { name: "Nebraska Power Shine",          category: "Exterior Cleaning" }
-    ]
-  },
-  {
-    number: "Round 1",
-    date:   "",
-    reach:  "3,000 homes",
-    front:  "/rounds/round-1-front.jpg",
-    back:   "/rounds/round-1-back.jpg",
-    advertisers: [
-      { name: "Kearney Marketplace",           category: "Retail" },
-      { name: "Whistlin' Wolf Bar & Lounge",   category: "Bar & Lounge" },
-      { name: "ASI Area Services",             category: "Sewer & Drain" },
-      { name: "Indulge",                       category: "Salon" },
-      { name: "Gleason Welding and Repair",    category: "Welding" },
-      { name: "The Solid Rock",                category: "Bookstore" },
-      { name: "Tuck N Store",                  category: "Storage" },
-      { name: "Clear Sweep Xpress",            category: "Junk Removal" },
-      { name: "Prairie Shine Window Cleaning", category: "Window Cleaning" },
-      { name: "Baker Renovation",              category: "Construction" },
-      { name: "Kearney Dog Bar Training",      category: "Dog Training" },
-      { name: "OTT Concrete Construction",     category: "Concrete" },
-      { name: "Precision Bookkeeping",         category: "Bookkeeping" },
-      { name: "Mapel Tree Service",            category: "Tree Service" }
-    ]
-  }
-];
-
-/* ===== rendering (no need to touch below) ===== */
-const box = document.getElementById("rounds");
-
-function esc(s){ return String(s==null?"":s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
-
-function sideHTML(src, label, round){
-  if (!src) return "";
-  return '<a class="side" href="'+esc(src)+'" target="_blank" rel="noopener">' +
-           '<span class="lbl">'+ esc(label) +'</span>' +
-           '<img src="'+ esc(src) +'" alt="'+ esc(round) +' '+ esc(label) +'" loading="lazy">' +
-           '<span class="zoom">Tap to enlarge</span>' +
-         '</a>';
-}
-
-ROUNDS.forEach(r=>{
-  const list = r.advertisers || [];
-
-  const advHTML = list.length
-    ? '<ul>' + list.map(a =>
-        '<li><span class="biz">'+ esc(a.name) +'</span>' +
-        (a.category ? '<span class="cat">'+ esc(a.category) +'</span>' : '') +
-        '</li>').join('') + '</ul>'
-    : '<div class="empty">Advertiser list coming soon.</div>';
-
-  const cards = sideHTML(r.front, "Front", r.number) + sideHTML(r.back, "Back", r.number);
-
-  const el = document.createElement("article");
-  el.className = "round";
-  el.innerHTML =
-    '<div class="round-head">' +
-      '<span class="round-num">'+ esc(r.number) +'</span>' +
-      (r.date ? '<span class="round-date">'+ esc(r.date) +'</span>' : '') +
-      (r.reach ? '<span class="round-reach">'+ esc(r.reach) +'</span>' : '') +
-    '</div>' +
-    '<div class="round-body">' +
-      (cards ? '<div class="cards">'+ cards +'</div>' : '') +
-      '<div class="adv"><h3>Who ran in this round</h3>'+ advHTML +'</div>' +
-    '</div>';
-
-  box.appendChild(el);
-});
-</script>
-
+<script src="/data/rounds.js"></script>
+<script src="/site.js"></script>
 </body>
 </html>

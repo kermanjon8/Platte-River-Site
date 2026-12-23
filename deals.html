@@ -5,139 +5,25 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Local Deals | The Online Board</title>
 <meta name="description" content="Current deals and offers from local central Nebraska businesses.">
-
-<!-- ===== favicon ===== -->
-<link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
-
-<!-- ===== social share preview (Facebook, iMessage, LinkedIn, etc.) ===== -->
+<link rel="canonical" href="https://platterivermarketing.com/deals">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Platte River Marketing">
 <meta property="og:title" content="Local Deals | The Online Board">
-<meta property="og:description" content="Current deals and offers from local central Nebraska businesses. Updated as they come in.">
+<meta property="og:description" content="Current deals and offers from local central Nebraska businesses.">
 <meta property="og:url" content="https://platterivermarketing.com/deals">
 <meta property="og:image" content="https://platterivermarketing.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Platte River Marketing, Kearney Nebraska">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Local Deals | The Online Board">
-<meta name="twitter:description" content="Current deals and offers from local central Nebraska businesses. Updated as they come in.">
-<meta name="twitter:image" content="https://platterivermarketing.com/og-image.png">
-<meta name="theme-color" content="#0E3A46">
-<link rel="canonical" href="https://platterivermarketing.com/deals">
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Libre+Franklin:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
+<meta name="theme-color" content="#092A34">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/anton.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/site.css">
-<style>
-:root{
-  --river:#0E3A46; --river-deep:#0A2A33; --river-ink:#072027;
-  --wheat:#E4A33A; --wheat-soft:#F3D08A;
-  --flag:#C0402A; --flag-deep:#9E3320;
-  --paper:#F4F1E9; --card:#FBF9F3;
-  --ink:#17201F; --ink-soft:#52605E;
-  --line:rgba(14,58,70,.16); --line-strong:rgba(14,58,70,.32);
-  --shadow:0 1px 0 rgba(14,58,70,.06), 0 12px 30px -18px rgba(7,32,39,.45);
-  --f-display:"Anton",Impact,sans-serif;
-  --f-body:"Libre Franklin",system-ui,sans-serif;
-  --wrap:1060px;
-}
-*{box-sizing:border-box}
-body{margin:0;font-family:var(--f-body);color:var(--ink);background:var(--paper);
-  line-height:1.55;-webkit-font-smoothing:antialiased}
-img{max-width:100%;display:block}
-a{color:inherit}
-.wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+<script>document.documentElement.className="js"</script>
 
-/* ---------- nav ---------- */
-.nav{background:var(--river-ink);border-bottom:1px solid rgba(244,241,233,.12)}
-.nav .wrap{display:flex;align-items:center;gap:24px;padding-top:13px;padding-bottom:13px;flex-wrap:wrap}
-.nav a{color:rgba(244,241,233,.72);text-decoration:none;font-size:.82rem;font-weight:700;
-  letter-spacing:.13em;text-transform:uppercase}
-.nav a:hover{color:var(--wheat)}
-.nav a.on{color:var(--wheat)}
-.nav .sp{margin-left:auto}
-
-/* ---------- header ---------- */
-.top{background:var(--flag);color:#fff;padding:34px 0 42px}
-.top .kicker{font-size:.72rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;
-  color:rgba(255,255,255,.8)}
-.top h1{font-family:var(--f-display);text-transform:uppercase;line-height:.95;
-  font-size:clamp(2.1rem,6vw,3.6rem);margin:.15em 0 14px;color:#fff}
-.top p{color:rgba(255,255,255,.92);margin:0;max-width:56ch;font-size:1.04rem}
-
-/* ---------- deals ---------- */
-.deals{padding:42px 0 12px}
-.deal-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
-.deal{
-  background:var(--card);border:1px solid var(--line);border-radius:4px;
-  box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column;
-  text-decoration:none;color:inherit;
-  transition:transform .14s ease,box-shadow .2s ease,border-color .2s ease;
-}
-a.deal:hover{transform:translateY(-3px);box-shadow:0 18px 40px -20px rgba(7,32,39,.55);border-color:var(--line-strong)}
-a.deal:focus-visible{outline:3px solid var(--flag);outline-offset:3px}
-
-.deal .shot img{width:100%;aspect-ratio:2/1;object-fit:cover}
-.deal-inner{padding:20px 22px 22px;display:flex;flex-direction:column;flex:1}
-.deal .cat{
-  align-self:flex-start;background:var(--river);color:var(--paper);
-  font-size:.63rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;
-  padding:5px 9px;border-radius:2px;margin-bottom:11px;
-}
-.deal .offer{
-  font-family:var(--f-display);text-transform:uppercase;color:var(--flag-deep);
-  font-size:1.6rem;line-height:1.02;margin:0 0 8px;
-}
-.deal .biz{font-weight:800;color:var(--river-deep);font-size:1rem;margin:0 0 8px}
-.deal .details{font-size:.93rem;color:var(--ink-soft);margin:0 0 14px;flex:1}
-.deal .code{
-  align-self:flex-start;display:inline-flex;align-items:baseline;gap:8px;
-  border:2px dashed var(--flag);border-radius:3px;padding:8px 12px;margin:0 0 14px;
-  background:#fff;
-}
-.deal .code .cl{font-size:.62rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--ink-soft)}
-.deal .code .cv{font-family:var(--f-display);text-transform:uppercase;font-size:1.05rem;color:var(--flag-deep);letter-spacing:.02em}
-.deal .ends{
-  font-size:.72rem;font-weight:800;letter-spacing:.11em;text-transform:uppercase;
-  color:var(--flag);border-top:1px dashed var(--line-strong);padding-top:11px;
-}
-.deal .go{font-weight:800;font-size:.9rem;color:var(--river);margin-top:8px}
-.deal .go::after{content:" →";color:var(--flag)}
-
-/* empty state */
-.none{
-  border:1px dashed var(--line-strong);border-radius:4px;padding:46px 26px;text-align:center;
-  background:repeating-linear-gradient(135deg, rgba(14,58,70,.03) 0 12px, transparent 12px 24px);
-}
-.none h2{font-family:var(--f-display);text-transform:uppercase;color:var(--river-deep);
-  font-size:1.7rem;margin:0 0 8px}
-.none p{color:var(--ink-soft);margin:0 auto;max-width:44ch}
-
-/* ---------- cta ---------- */
-.cta{background:var(--river-deep);color:var(--paper);padding:46px 0;margin-top:34px}
-.cta h2{font-family:var(--f-display);text-transform:uppercase;font-size:clamp(1.7rem,4.4vw,2.5rem);
-  line-height:.98;margin:0 0 12px}
-.cta h2 em{font-style:normal;color:var(--wheat)}
-.cta p{color:rgba(244,241,233,.85);max-width:56ch;margin:0 0 22px}
-.btn{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:.98rem;
-  padding:13px 22px;border-radius:2px;text-decoration:none;border:2px solid transparent}
-.btn-primary{background:var(--wheat);color:var(--river-ink)}
-.btn-primary:hover{background:var(--wheat-soft)}
-
-/* ---------- footer ---------- */
-.foot{background:var(--river-ink);color:rgba(244,241,233,.72);padding:30px 0;font-size:.88rem}
-.foot a{color:var(--wheat-soft);text-decoration:none;font-weight:600}
-.foot a:hover{color:var(--wheat)}
-
-@media (max-width:720px){ .deal-grid{grid-template-columns:1fr} }
-@media (prefers-reduced-motion:reduce){*{transition:none!important}}
-</style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-0B7E23MN36"></script>
 <script>
@@ -166,206 +52,81 @@ src="https://www.facebook.com/tr?id=1459053552757348&ev=PageView&noscript=1"
 <!-- End Meta Pixel Code -->
 </head>
 <body>
-
-<!-- ============ TOP NAVIGATION (same on every page) ============ -->
-<header class="topnav">
-  <div class="tn-wrap">
-    <a class="tn-brand" href="/">Platte River <span>Marketing</span></a>
-    <input type="checkbox" id="tn-toggle" class="tn-toggle" aria-label="Show the menu">
-    <label for="tn-toggle" class="tn-btn">Menu</label>
-    <nav class="tn-links" aria-label="Main">
+<a class="skip" href="#main">Skip to the page</a>
+<!-- ============ TOP MENU (same on every page) ============ -->
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/">Platte River Marketing</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav class="menu" id="menu" aria-label="Main">
       <a href="/kearney-insider">The Kearney Insider</a>
-      <a href="/board" aria-current="page">Online Board</a>
+      <a href="/board" aria-current=page>Online Board</a>
       <a href="/mailers">Solo Mailers</a>
       <a href="/websites">Websites</a>
       <a href="/marketing">Ads and Design</a>
-      <a class="tn-cta" href="/claim">Contact</a>
+      <a href="/about">About</a>
+      <a class="btn go" href="/claim">Contact</a>
     </nav>
   </div>
 </header>
-<div class="subnav">
-  <div class="tn-wrap">
-    <span class="sn-name">The Online Board</span>
-    <a href="/board">The board</a>
-    <a href="/deals" aria-current="page">Deals</a>
-    <a href="/claim?service=board">Claim a spot</a>
-  </div>
-</div>
-
-<header class="top">
+<nav class="sub" aria-label="The Online Board"><div class="wrap"><a href="/board">The board</a><a href="/deals" aria-current=page>Deals</a><a href="/claim?service=board">Claim a spot</a></div></nav>
+<main id="main">
+<section class="open flag">
   <div class="wrap">
-    <span class="kicker">Right now in central Nebraska</span>
-    <h1>Special deals</h1>
-    <p>Real offers from local businesses, updated as they come in. Deals come off
-       this page the day they expire, so everything you see here is live.</p>
-  </div>
-</header>
-
-<main class="deals">
-  <div class="wrap" id="deals"><!-- rendered below --></div>
-</main>
-
-<section class="cta">
-  <div class="wrap">
-    <h2>Run your deal here. <em>Free with any spot.</em></h2>
-    <p>Every business on the board can post an offer to this page at no extra cost.
-       It's the page people actually come here for.</p>
-    <a class="btn btn-primary" href="/claim?service=board">Get a spot on the board</a>
+    <h1>Local deals</h1>
+    <p class="lede">Real offers from local businesses in central Nebraska. When a deal has an end date, it comes off this page after that day.</p>
   </div>
 </section>
+<!-- Deals come from data/board.js -->
+<section class="band"><div class="wrap"><div class="deals" id="deals" style="margin-top:0"></div></div></section>
+<section class="band river">
+  <div class="wrap">
+    <h2>Run your deal here.</h2>
+    <p class="lede">It's free with any spot on the Online Board.</p>
+    <div class="acts"><a class="btn go" href="/claim?service=board">Claim a spot</a><a class="btn line" href="tel:+19083704160">Call 908-370-4160</a></div>
+  </div>
+</section>
+</main>
 
 <!-- ============ FOOTER (same on every page) ============ -->
-<footer class="sitefoot">
-  <div class="sf-wrap">
-    <div class="sf-cols">
+<footer class="foot">
+  <svg class="braid" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true" stroke-width="2.5"><path d="M-20 420C160 340 260 470 430 400S700 300 860 370s240 60 380-20M-20 440C140 480 300 520 450 440S690 420 850 400s260 90 390 10M-20 410C120 300 270 330 420 380S720 460 880 340s220-60 360 0M-20 460C200 560 320 430 470 470S760 540 900 440s210 40 340 30M-20 400C180 240 330 280 470 350S740 230 900 310s200-90 340-40"/><path stroke-width="9" d="M-20 430C150 410 280 500 440 420S690 350 855 385s250 70 385-5"/></svg>
+  <div class="wrap">
+    <div class="g">
       <div>
-        <div class="sf-mark">Platte River<br><span>Marketing</span></div>
+        <h2>Platte River Marketing</h2>
         <p>Local marketing for central Nebraska businesses, run by Jonathan Kerman in Kearney.</p>
       </div>
       <div>
-        <h2>Services</h2>
+        <h3>Services</h3>
         <ul>
           <li><a href="/kearney-insider">The Kearney Insider (printed mailer)</a></li>
-          <li><a href="/board">The Online Board</a></li>
+          <li><a href="/rounds">Past cards</a></li>
+          <li><a href="/grand-island">The Grand Island Insider</a></li>
           <li><a href="/mailers">Solo and semi-solo mailers</a></li>
+          <li><a href="/board">The Online Board</a></li>
+          <li><a href="/deals">Local deals</a></li>
           <li><a href="/websites">Website design</a></li>
           <li><a href="/marketing">Ads and design</a></li>
         </ul>
       </div>
       <div>
-        <h2>Reach me</h2>
+        <h3>Reach me</h3>
         <ul>
-          <li><a href="tel:19083704160">908-370-4160</a> (call or text)</li>
+          <li><a href="tel:+19083704160">908-370-4160</a> (call or text)</li>
           <li><a href="mailto:jonathan@platterivermarketing.com">jonathan@platterivermarketing.com</a></li>
           <li><a href="/claim">Send me a note</a></li>
-          <li>
-            <a class="sf-fb" href="https://www.facebook.com/share/1GYTginALE/" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.52 1.5-3.91 3.77-3.91 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.78-1.63 1.57v1.89h2.78l-.45 2.91h-2.33V22c4.78-.76 8.44-4.92 8.44-9.94z"/></svg>
-              <span>Facebook</span>
-            </a>
-          </li>
+          <li><a href="https://www.facebook.com/share/1GYTginALE/" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="/about">About me</a></li>
         </ul>
       </div>
     </div>
-    <div class="sf-legal">&copy; <span id="yr"></span> Platte River Marketing, LLC. Kearney, Nebraska.</div>
+    <p class="legal">&copy; <span data-year>2026</span> Platte River Marketing, LLC. Kearney, Nebraska.</p>
   </div>
 </footer>
-<script>(function(){var y=document.getElementById("yr");if(y)y.textContent=new Date().getFullYear();})();</script>
+<nav class="thumb" aria-label="Quick contact"><a href="tel:+19083704160">Call</a><a href="sms:+19083704160">Text</a><a href="/claim">Send a note</a></nav>
 
-
-<script>
-/* =================================================================
-   EDIT YOUR DEALS HERE
-   -----------------------------------------------------------------
-   offer    : the headline. SHORT and punchy. This is the hook.
-   business : who's running it
-   category : small tag above the offer
-   details  : the fine print / what it covers
-   code     : optional promo code, shown in a dashed box. "" to skip.
-   ends     : Leave as ""  to keep the deal up until you remove it yourself.
-              Or put a date in:
-              "YYYY-MM-DD"  the day this deal drops off the page by
-              itself. SET THIS TO MATCH THE END DATE ON THEIR AD SPOT
-              in index.html, so the deal and the ad expire together and
-              you never promote a business that stopped advertising.
-   showEnds : keep this FALSE. The deal still expires on the date above,
-              but visitors never see a date on the card. Only set it to
-              true if you want a card to visibly say "Ends September 25"
-              to create urgency on a genuinely limited-time offer.
-   link     : where it sends them
-   image    : optional. "/deals/name.png" at 800x400. "" to skip.
-   ================================================================= */
-
-const DEALS = [
-  {
-    offer:    "30% off a private training session",
-    business: "Kearney Dog Bar Training",
-    category: "Dog Training",
-    details:  "Expert-led private training and behavior coaching. Positive reinforcement, real-world results.",
-    code:     "FLYERFALL",
-    ends:     "",
-    showEnds: false,
-    link:     "https://kearneydogbar.com/",
-    image:    ""
-  },
-  {
-    offer:    "10% off, plus a free consultation",
-    business: "Yuletide Lighting Co",
-    category: "Lighting",
-    details:  "Permanent lighting and Christmas lighting. Free consultation and estimating, no obligation.",
-    code:     "KEARNEY INSIDER",
-    ends:     "",
-    showEnds: false,
-    link:     "https://www.facebook.com/p/Yuletide-Lighting-Co-61567820511411/",
-    image:    ""
-  },
-  {
-    offer:    "$1 off all drinks, 4 to 6 every weekday",
-    business: "Whistlin' Wolf Bar & Lounge",
-    category: "Bar & Lounge",
-    details:  "Happy hour Monday through Friday. Moonlight specials too: $3 domestic beers and well drinks, 10pm to 1am Monday through Saturday and all day Sunday. 12 East 21st Street, downtown on the bricks.",
-    code:     "",
-    ends:     "",
-    showEnds: false,
-    link:     "https://www.facebook.com/p/Whistlin-Wolf-Bar-Lounge-61551043024109/",
-    image:    ""
-  }
-];
-
-/* ===== rendering (no need to touch below) ===== */
-function esc(s){ return String(s==null?"":s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
-
-function stillGood(d){
-  if (!d.ends) return true;
-  const now = new Date(); now.setHours(0,0,0,0);
-  return now <= new Date(d.ends);
-}
-
-function prettyDate(s){
-  if(!s) return "";
-  const p = s.split("-");
-  const dt = new Date(+p[0], +p[1]-1, +p[2]);
-  return dt.toLocaleDateString("en-US",{month:"long", day:"numeric"});
-}
-
-const box  = document.getElementById("deals");
-const live = DEALS.filter(stillGood);
-
-if (!live.length){
-  box.innerHTML =
-    '<div class="none">' +
-      '<h2>No deals running right now</h2>' +
-      '<p>Check back soon. New offers from local businesses get posted here as they come in.</p>' +
-    '</div>';
-} else {
-  const grid = document.createElement("div");
-  grid.className = "deal-grid";
-
-  live.forEach(d=>{
-    const a = document.createElement("a");
-    a.className = "deal";
-    a.href = d.link || "#";
-    if (d.link){ a.target = "_blank"; a.rel = "noopener"; }
-    a.setAttribute("aria-label", (d.business||"") + ": " + (d.offer||"deal"));
-
-    a.innerHTML =
-      (d.image ? '<div class="shot"><img src="'+esc(d.image)+'" alt="'+esc(d.business)+'"></div>' : '') +
-      '<div class="deal-inner">' +
-        (d.category ? '<span class="cat">'+esc(d.category)+'</span>' : '') +
-        '<p class="offer">'+ esc(d.offer) +'</p>' +
-        '<p class="biz">'+ esc(d.business) +'</p>' +
-        (d.details ? '<p class="details">'+ esc(d.details) +'</p>' : '<p class="details"></p>') +
-        (d.code ? '<span class="code"><span class="cl">Code</span><span class="cv">'+ esc(d.code) +'</span></span>' : '') +
-        (d.ends && d.showEnds !== false ? '<span class="ends">Ends '+ esc(prettyDate(d.ends)) +'</span>' : '') +
-        '<span class="go">See the deal</span>' +
-      '</div>';
-
-    grid.appendChild(a);
-  });
-
-  box.appendChild(grid);
-}
-</script>
-
+<script src="/data/board.js"></script>
+<script src="/site.js"></script>
 </body>
 </html>

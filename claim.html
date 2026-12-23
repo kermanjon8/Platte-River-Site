@@ -5,13 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Contact | Platte River Marketing</title>
 <meta name="description" content="Tell me what you need: a spot on The Kearney Insider mailer, an Online Board ad, a solo mailer, a website, or ads. Platte River Marketing, Kearney, Nebraska.">
-
-<!-- ===== favicon ===== -->
-<link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
-
-<!-- ===== social share preview (Facebook, iMessage, LinkedIn, etc.) ===== -->
+<link rel="canonical" href="https://platterivermarketing.com/claim">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Platte River Marketing">
 <meta property="og:title" content="Contact | Platte River Marketing">
@@ -20,143 +14,16 @@
 <meta property="og:image" content="https://platterivermarketing.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Platte River Marketing, Kearney Nebraska">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Contact | Platte River Marketing">
-<meta name="twitter:description" content="Tell me what you need: a spot on The Kearney Insider mailer, an Online Board ad, a solo mailer, a website, or ads. Platte River Marketing, Kearney, Nebraska.">
-<meta name="twitter:image" content="https://platterivermarketing.com/og-image.png">
-<meta name="theme-color" content="#0E3A46">
-<link rel="canonical" href="https://platterivermarketing.com/claim">
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Libre+Franklin:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
+<meta name="theme-color" content="#092A34">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/anton.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/site.css">
-<style>
-:root{
-  --river:#0E3A46; --river-deep:#0A2A33; --river-ink:#072027;
-  --wheat:#E4A33A; --wheat-soft:#F3D08A;
-  --paper:#F4F1E9; --card:#FBF9F3;
-  --ink:#17201F; --ink-soft:#52605E;
-  --line:rgba(14,58,70,.16); --line-strong:rgba(14,58,70,.32);
-  --f-display:"Anton",Impact,sans-serif;
-  --f-body:"Libre Franklin",system-ui,sans-serif;
-  --wrap:780px;
-}
-*{box-sizing:border-box}
-body{margin:0;font-family:var(--f-body);color:var(--ink);background:var(--paper);line-height:1.55;-webkit-font-smoothing:antialiased}
-.wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
-a{color:inherit}
+<script>document.documentElement.className="js"</script>
 
-/* ---------- nav ---------- */
-.nav{background:var(--river-ink);border-bottom:1px solid rgba(244,241,233,.12)}
-.nav .wrap{display:flex;align-items:center;gap:26px;padding-top:13px;padding-bottom:13px;flex-wrap:wrap;max-width:1060px}
-.nav a{color:rgba(244,241,233,.72);text-decoration:none;font-size:.82rem;font-weight:700;
-  letter-spacing:.13em;text-transform:uppercase}
-.nav a:hover{color:var(--wheat)}
-.nav a.on{color:var(--wheat)}
-.nav .sp{margin-left:auto}
-
-/* ---------- header ---------- */
-.top{background:var(--river);color:var(--paper);padding:22px 0 34px}
-.back{font-size:.82rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
-  color:var(--wheat-soft);text-decoration:none;display:inline-block;margin-bottom:20px}
-.back:hover{color:var(--wheat)}
-.top h1{font-family:var(--f-display);text-transform:uppercase;line-height:.95;
-  font-size:clamp(2rem,6vw,3.2rem);margin:0 0 12px}
-.top h1 em{font-style:normal;color:var(--wheat)}
-.top p{color:rgba(244,241,233,.85);margin:0;max-width:56ch;font-size:1.02rem}
-
-/* ---------- form ---------- */
-.formwrap{padding:40px 0 60px}
-fieldset{border:0;padding:0;margin:0 0 34px}
-legend{
-  font-family:var(--f-display);text-transform:uppercase;color:var(--river-deep);
-  font-size:1.35rem;letter-spacing:.01em;margin-bottom:4px;padding:0;
-}
-.legend-note{font-size:.9rem;color:var(--ink-soft);margin:0 0 18px}
-
-.field{margin-bottom:18px}
-label{display:block;font-weight:700;font-size:.9rem;margin-bottom:6px;color:var(--river-deep)}
-label .req{color:#B4432B}
-.hint{font-weight:500;font-size:.82rem;color:var(--ink-soft);margin-top:4px}
-
-input[type=text],input[type=email],input[type=tel],input[type=url],select,textarea{
-  width:100%;padding:12px 13px;font-family:var(--f-body);font-size:1rem;color:var(--ink);
-  background:var(--card);border:1px solid var(--line-strong);border-radius:3px;
-}
-textarea{min-height:96px;resize:vertical}
-input:focus,select:focus,textarea:focus{outline:3px solid var(--wheat);outline-offset:1px;border-color:var(--river)}
-
-/* radio cards — each card is a <label> so the whole thing is tappable */
-.choices{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
-.choice{display:block;margin:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
-.choice > input{
-  position:absolute;width:1px;height:1px;opacity:0;
-  margin:0;pointer-events:none;
-}
-.choice > .box{
-  display:block;padding:16px 14px;min-height:92px;
-  border:1px solid var(--line-strong);border-radius:3px;
-  background:var(--card);transition:border-color .15s,background .15s,box-shadow .15s;
-}
-.choice .nm{display:block;font-family:var(--f-display);text-transform:uppercase;font-size:1.15rem;color:var(--river-deep);line-height:1.1}
-.choice .pr{display:block;font-weight:800;font-size:1.05rem;margin-top:4px}
-.choice .dm{display:block;font-size:.74rem;color:var(--ink-soft);letter-spacing:.06em;text-transform:uppercase;font-weight:700;margin-top:4px}
-.choice > input:checked ~ .box{
-  border-color:var(--river);background:#fff;box-shadow:inset 0 0 0 2px var(--river);
-}
-.choice > input:focus-visible ~ .box{outline:3px solid var(--wheat);outline-offset:2px}
-
-/* file input */
-input[type=file]{
-  width:100%;padding:14px;font-family:var(--f-body);font-size:.94rem;
-  background:var(--card);border:1px dashed var(--line-strong);border-radius:3px;cursor:pointer;
-}
-input[type=file]:focus{outline:3px solid var(--wheat)}
-
-/* checkbox row */
-.check{display:flex;gap:10px;align-items:flex-start;margin-bottom:10px}
-.check input{margin-top:4px;width:17px;height:17px;flex:0 0 auto;accent-color:var(--river)}
-.check label{font-weight:500;font-size:.95rem;margin:0;color:var(--ink)}
-
-/* terms box */
-.terms-box{
-  background:var(--card);border-left:3px solid var(--wheat);
-  padding:16px 18px;font-size:.88rem;color:var(--ink-soft);margin-bottom:26px;line-height:1.65;
-}
-.terms-box strong{color:var(--river-deep)}
-
-.submit{
-  background:var(--wheat);color:var(--river-ink);border:0;border-radius:2px;
-  font-family:var(--f-body);font-weight:800;font-size:1.05rem;padding:16px 30px;
-  cursor:pointer;transition:background .18s,transform .1s;
-}
-.submit:hover{background:var(--wheat-soft)}
-.submit:active{transform:translateY(1px)}
-.submit:focus-visible{outline:3px solid var(--river);outline-offset:3px}
-.after-submit{font-size:.86rem;color:var(--ink-soft);margin-top:12px}
-
-/* ---------- footer ---------- */
-.foot{background:var(--river-ink);color:rgba(244,241,233,.72);padding:30px 0;font-size:.88rem}
-.foot a{color:var(--wheat-soft);text-decoration:none;font-weight:600}
-.foot a:hover{color:var(--wheat)}
-
-@media (max-width:620px){
-  .choices{grid-template-columns:1fr}
-}
-@media (prefers-reduced-motion:reduce){*{transition:none!important}}
-
-/* ---------- service picker + board-only block ---------- */
-.pick{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 22px}
-.pick .check{margin-bottom:0;padding:9px 0;border-bottom:1px solid var(--line)}
-.pick .check label small{display:block;font-size:.8rem;color:var(--ink-soft)}
-#board-only[hidden]{display:none}
-.top a.inline{color:var(--wheat-soft)}
-@media (max-width:620px){ .pick{grid-template-columns:1fr} }
-</style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-0B7E23MN36"></script>
 <script>
@@ -185,311 +52,120 @@ src="https://www.facebook.com/tr?id=1459053552757348&ev=PageView&noscript=1"
 <!-- End Meta Pixel Code -->
 </head>
 <body>
-
-<!-- ============ TOP NAVIGATION (same on every page) ============ -->
-<header class="topnav">
-  <div class="tn-wrap">
-    <a class="tn-brand" href="/">Platte River <span>Marketing</span></a>
-    <input type="checkbox" id="tn-toggle" class="tn-toggle" aria-label="Show the menu">
-    <label for="tn-toggle" class="tn-btn">Menu</label>
-    <nav class="tn-links" aria-label="Main">
+<a class="skip" href="#main">Skip to the page</a>
+<!-- ============ TOP MENU (same on every page) ============ -->
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/">Platte River Marketing</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav class="menu" id="menu" aria-label="Main">
       <a href="/kearney-insider">The Kearney Insider</a>
       <a href="/board">Online Board</a>
       <a href="/mailers">Solo Mailers</a>
       <a href="/websites">Websites</a>
       <a href="/marketing">Ads and Design</a>
-      <a class="tn-cta" href="/claim" aria-current="page">Contact</a>
+      <a href="/about">About</a>
+      <a class="btn go" href="/claim">Contact</a>
     </nav>
   </div>
 </header>
 
-<header class="top">
+<main id="main">
+<!-- =====================================================
+     NETLIFY FORM. The form name must stay "claim-a-spot":
+     the email notification in Netlify is tied to it.
+     Step 2 sends the name and phone right away. Step 3
+     sends a second, fuller copy if they add details.
+     ===================================================== -->
+<section class="formband">
   <div class="wrap">
-    <h1>Tell me <em>what you need.</em></h1>
-    <p>Fill this out and I'll get back to you, usually within a business day.
-       It takes about two minutes. Nothing is charged here.</p>
-  </div>
-</header>
-
-<main class="formwrap">
-  <div class="wrap">
-
-    <!-- =====================================================
-         NETLIFY FORM
-         The form name must stay "claim-a-spot". Your email
-         notification in Netlify is tied to that name.
-         View submissions at: Netlify > your project > Forms
-         ===================================================== -->
-    <form name="claim-a-spot"
-          method="POST"
-          data-netlify="true"
-          enctype="multipart/form-data"
-          action="/thanks">
-
+    <h1 class="nojs">Tell me what you need</h1>
+    <form class="ask" name="claim-a-spot" method="POST" data-netlify="true" enctype="multipart/form-data" action="/thanks">
       <input type="hidden" name="form-name" value="claim-a-spot">
+      <input type="hidden" name="Stage" id="stage" value="Complete">
+      <div class="prog" aria-hidden="true"><i></i></div>
 
-      <!-- ============ WHAT THEY WANT ============ -->
-      <fieldset>
-        <legend>What are you interested in?</legend>
-        <p class="legend-note">Check everything that applies.</p>
-
-        <div class="pick">
-          <div class="check">
-            <input type="checkbox" id="s-insider" name="Interested in" value="The Kearney Insider (printed mailer)">
-            <label for="s-insider">The Kearney Insider <small>Printed postcard, 3,000 Kearney homes</small></label>
-          </div>
-          <div class="check">
-            <input type="checkbox" id="s-board" name="Interested in" value="Online Board spot">
-            <label for="s-board">An Online Board spot <small>Ad on this website, from $25 a month</small></label>
-          </div>
-          <div class="check">
-            <input type="checkbox" id="s-mailers" name="Interested in" value="Solo or semi-solo mailer">
-            <label for="s-mailers">A solo or semi-solo mailer <small>Your own card, your own audience</small></label>
-          </div>
-          <div class="check">
-            <input type="checkbox" id="s-websites" name="Interested in" value="Website design">
-            <label for="s-websites">A website <small>Designed, built, and put live</small></label>
-          </div>
-          <div class="check">
-            <input type="checkbox" id="s-marketing" name="Interested in" value="Ads management or design work">
-            <label for="s-marketing">Ads or design work <small>Facebook, Google, logos, flyers</small></label>
-          </div>
-          <div class="check">
-            <input type="checkbox" id="s-unsure" name="Interested in" value="Not sure yet">
-            <label for="s-unsure">Not sure yet <small>Tell me the goal and I'll suggest one</small></label>
-          </div>
-        </div>
-      </fieldset>
-
-      <!-- ============ ABOUT THE BUSINESS ============ -->
-      <fieldset>
-        <legend>About your business</legend>
-        <p class="legend-note">The basics, so I know who I'm talking to.</p>
-
-        <div class="field">
-          <label for="business">Business name <span class="req">*</span></label>
-          <input type="text" id="business" name="Business name" required>
-        </div>
-
-        <div class="field">
-          <label for="contact">Your name <span class="req">*</span></label>
-          <input type="text" id="contact" name="Contact name" required>
-        </div>
-
-        <div class="field">
-          <label for="town">Town <span class="req">*</span></label>
-          <select id="town" name="Town" required>
-            <option value="">Choose your town</option>
-            <option>Kearney</option>
-            <option>Grand Island</option>
-            <option>Hastings</option>
-            <option>Holdrege</option>
-            <option>Lexington</option>
-            <option>Other / nearby</option>
-          </select>
-        </div>
-
-        <div class="field">
-          <label for="category">What does your business do? <span class="req">*</span></label>
-          <input type="text" id="category" name="Category" required
-                 placeholder="Roofing, insurance, detailing, dental, etc.">
-        </div>
-      </fieldset>
-
-      <!-- ============ CONTACT ============ -->
-      <fieldset>
-        <legend>How to reach you</legend>
-        <p class="legend-note">I'll reply by email, or call or text if you'd rather.</p>
-
-        <div class="field">
-          <label for="email">Email <span class="req">*</span></label>
-          <input type="email" id="email" name="Email" required>
-        </div>
-
-        <div class="field">
-          <label for="phone">Phone <span class="req">*</span></label>
-          <input type="tel" id="phone" name="Phone" required>
-        </div>
-      </fieldset>
-
-      <!-- ============ ONLINE BOARD ONLY ============
-           This block only shows when "An Online Board spot" is checked. -->
-      <div id="board-only">
-        <fieldset>
-          <legend>Your Online Board spot</legend>
-          <p class="legend-note">Not sure which size? Pick the closest one and I'll sort it out with you.</p>
-
-          <div class="field">
-            <div class="choices">
-              <label class="choice" for="t-logo">
-                <input type="radio" id="t-logo" name="Spot size" value="Logo Spot - $25/mo">
-                <span class="box">
-                  <span class="nm">Logo</span>
-                  <span class="pr">$25/mo</span>
-                  <span class="dm">400 × 400</span>
-                </span>
-              </label>
-              <label class="choice" for="t-promo">
-                <input type="radio" id="t-promo" name="Spot size" value="Promo Spot - $50/mo">
-                <span class="box">
-                  <span class="nm">Promo</span>
-                  <span class="pr">$50/mo</span>
-                  <span class="dm">800 × 400</span>
-                </span>
-              </label>
-              <label class="choice" for="t-spot">
-                <input type="radio" id="t-spot" name="Spot size" value="Spotlight - $100/mo">
-                <span class="box">
-                  <span class="nm">Spotlight</span>
-                  <span class="pr">$100/mo</span>
-                  <span class="dm">1200 × 500</span>
-                </span>
-              </label>
-            </div>
-          </div>
-
-          <div class="field">
-            <label for="length">How long do you want to run?</label>
-            <select id="length" name="Run length">
-              <option>1 month</option>
-              <option>3 months</option>
-              <option>6 months</option>
-              <option>Not sure yet</option>
-            </select>
-          </div>
-
-          <div class="field">
-            <label for="link">Where should your ad send people?</label>
-            <input type="text" id="link" name="Destination link"
-                   placeholder="yourbusiness.com or your Facebook page">
-            <p class="hint">This is the page people land on when they click your ad.</p>
-          </div>
-
-          <div class="field">
-            <label>What are you running?</label>
-            <div class="check">
-              <input type="checkbox" id="a1" name="Ad plan" value="I have my own ad ready">
-              <label for="a1">I have my own ad ready to go</label>
-            </div>
-            <div class="check">
-              <input type="checkbox" id="a2" name="Ad plan" value="I want to run a promotion">
-              <label for="a2">I want to run a promotion or special offer</label>
-            </div>
-            <div class="check">
-              <input type="checkbox" id="a3" name="Ad plan" value="I need help designing it">
-              <label for="a3">I need help designing it</label>
-            </div>
-          </div>
-
-          <div class="field">
-            <label for="promo">What's the offer?</label>
-            <textarea id="promo" name="Promotion details"
-                      placeholder="10% off first service, free estimates this month, buy one get one, etc."></textarea>
-            <p class="hint">Skip this if you're just running your logo.</p>
-          </div>
-        </fieldset>
+      <div class="step now">
+        <h2 tabindex="-1">What can I help you with?</h2>
+        <p class="intro">Pick the closest one. Nothing is charged here.</p>
+        <div class="pick"><label for="s-insider"><input type="radio" id="s-insider" name="Interested in" value="The Kearney Insider (printed mailer)">The Kearney Insider<span>A spot on the postcard that goes to 3,000 Kearney homes</span></label><label for="s-grandisland"><input type="radio" id="s-grandisland" name="Interested in" value="The Grand Island Insider (first card)">The Grand Island Insider<span>A spot on the first Grand Island card</span></label><label for="s-mailers"><input type="radio" id="s-mailers" name="Interested in" value="Solo or semi-solo mailer">A solo or semi-solo mailer<span>Your own card, your own audience</span></label><label for="s-board"><input type="radio" id="s-board" name="Interested in" value="Online Board spot">An Online Board spot<span>An ad on this website, from $25 a month</span></label><label for="s-websites"><input type="radio" id="s-websites" name="Interested in" value="Website design">A website<span>Designed, built, and put live</span></label><label for="s-marketing"><input type="radio" id="s-marketing" name="Interested in" value="Ads management or design work">Ads or design work<span>Facebook, Google, logos, flyers</span></label><label for="s-unsure"><input type="radio" id="s-unsure" name="Interested in" value="Not sure yet">Not sure yet<span>Tell me the goal and I'll suggest one</span></label></div>
+        <div class="acts"><button class="btn dark" type="button" id="next1">Next</button></div>
       </div>
 
-      <!-- ============ DETAILS ============ -->
-      <fieldset>
-        <legend>The details</legend>
-        <p class="legend-note">A sentence or two is plenty.</p>
-
-        <div class="field">
-          <label for="notes">What are you trying to do?</label>
-          <textarea id="notes" name="Notes"
-                    placeholder="What you want to promote, timing, budget if you have one, questions, whatever helps."></textarea>
-        </div>
-
-        <div class="field">
-          <label for="upload">Upload a logo, an ad, or anything helpful</label>
-          <input type="file" id="upload" name="Ad file" accept="image/*,.pdf">
-          <p class="hint">Optional. JPG, PNG, or PDF.</p>
-        </div>
-      </fieldset>
-
-      <div class="terms-box">
-        <strong>What happens next:</strong> I'll reach out to talk through what you need and
-        what it costs. No payment is taken on this page. For Online Board spots: spots are
-        paid before they go live, every ad is reviewed before it's posted, I reserve the right
-        to reject or remove any ad, and spots are non-refundable once your ad is live.
+      <div class="step">
+        <h2 id="t2" tabindex="-1">Where can I reach you?</h2>
+        <p class="intro">I usually get back to people within a business day.</p>
+        <div class="f"><label for="contact">Your name</label><input type="text" id="contact" name="Contact name" autocomplete="name" required></div>
+        <div class="f"><label for="phone">Phone</label><input type="tel" id="phone" name="Phone" autocomplete="tel" required></div>
+        <div class="f"><label for="email">Email <small>(optional)</small></label><input type="email" id="email" name="Email" autocomplete="email"></div>
+        <p class="err" id="err" role="alert" hidden></p>
+        <div class="acts"><button class="btn dark" type="button" id="send2">Send it</button><button class="textbtn" type="button" id="back2">Change what I picked</button></div>
       </div>
 
-      <button type="submit" class="submit">Send my request</button>
-      <p class="after-submit">Or call or text <a href="tel:19083704160">908-370-4160</a>.</p>
+      <div class="step">
+        <p class="ok">Got it. I have your name and number, and I'll be in touch.</p>
+        <h2 tabindex="-1">Want to save us some back and forth?</h2>
+        <p class="intro">All of this is optional.</p>
+        <div class="f"><label for="business">Business name</label><input type="text" id="business" name="Business name" autocomplete="organization"></div>
+        <div class="f"><label for="category">What does your business do?</label><input type="text" id="category" name="Category" placeholder="Roofing, insurance, detailing, dental"></div>
+        <div class="f"><label for="town">Town</label><select id="town" name="Town"><option value="">Choose your town</option><option>Kearney</option><option>Grand Island</option><option>Hastings</option><option>Holdrege</option><option>Lexington</option><option>Other or nearby</option></select></div>
 
+        <!-- only shows for Online Board requests -->
+        <div id="board-only">
+          <fieldset class="f"><legend class="lab">Spot size</legend><div class="pick"><label for="t-logo"><input type="radio" id="t-logo" name="Spot size" value="Logo Spot - $25/mo">Logo, $25 a month<span>400 x 400 pixels</span></label><label for="t-promo"><input type="radio" id="t-promo" name="Spot size" value="Promo Spot - $50/mo">Promo, $50 a month<span>800 x 400 pixels</span></label><label for="t-spot"><input type="radio" id="t-spot" name="Spot size" value="Spotlight - $100/mo">Spotlight, $100 a month<span>1200 x 500 pixels</span></label></div></fieldset>
+          <div class="f"><label for="length">How long do you want to run?</label><select id="length" name="Run length"><option>Not sure yet</option><option>1 month</option><option>3 months</option><option>6 months</option></select></div>
+          <div class="f"><label for="link">Where should your ad send people?</label><input type="text" id="link" name="Destination link" placeholder="yourbusiness.com or your Facebook page"></div>
+          <div class="f"><label for="promo">What's the offer?</label><textarea id="promo" name="Promotion details" placeholder="Skip this if you're just running your logo"></textarea></div>
+          <p class="fine">Spots are paid before they go live, and every ad is reviewed before it's posted. I reserve the right to reject or remove any ad, and spots are non-refundable once your ad is live.</p>
+        </div>
+
+        <div class="f"><label for="notes">What are you trying to do?</label><textarea id="notes" name="Notes" placeholder="What you want to promote, timing, budget if you have one, questions"></textarea></div>
+        <div class="f"><label for="upload">Logo, ad, or anything helpful <small>(JPG, PNG, or PDF)</small></label><input type="file" id="upload" name="Ad file" accept="image/*,.pdf"></div>
+        <div class="acts"><button class="btn dark" type="submit">Add these details</button><a class="btn line" href="/thanks">Skip, I'm done</a></div>
+      </div>
     </form>
+    <p class="fine">Rather talk? Call or text <a href="tel:+19083704160">908-370-4160</a> or email <a href="mailto:jonathan@platterivermarketing.com">jonathan@platterivermarketing.com</a>.</p>
   </div>
+</section>
 </main>
 
 <!-- ============ FOOTER (same on every page) ============ -->
-<footer class="sitefoot">
-  <div class="sf-wrap">
-    <div class="sf-cols">
+<footer class="foot">
+  <svg class="braid" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true" stroke-width="2.5"><path d="M-20 420C160 340 260 470 430 400S700 300 860 370s240 60 380-20M-20 440C140 480 300 520 450 440S690 420 850 400s260 90 390 10M-20 410C120 300 270 330 420 380S720 460 880 340s220-60 360 0M-20 460C200 560 320 430 470 470S760 540 900 440s210 40 340 30M-20 400C180 240 330 280 470 350S740 230 900 310s200-90 340-40"/><path stroke-width="9" d="M-20 430C150 410 280 500 440 420S690 350 855 385s250 70 385-5"/></svg>
+  <div class="wrap">
+    <div class="g">
       <div>
-        <div class="sf-mark">Platte River<br><span>Marketing</span></div>
+        <h2>Platte River Marketing</h2>
         <p>Local marketing for central Nebraska businesses, run by Jonathan Kerman in Kearney.</p>
       </div>
       <div>
-        <h2>Services</h2>
+        <h3>Services</h3>
         <ul>
           <li><a href="/kearney-insider">The Kearney Insider (printed mailer)</a></li>
-          <li><a href="/board">The Online Board</a></li>
+          <li><a href="/rounds">Past cards</a></li>
+          <li><a href="/grand-island">The Grand Island Insider</a></li>
           <li><a href="/mailers">Solo and semi-solo mailers</a></li>
+          <li><a href="/board">The Online Board</a></li>
+          <li><a href="/deals">Local deals</a></li>
           <li><a href="/websites">Website design</a></li>
           <li><a href="/marketing">Ads and design</a></li>
         </ul>
       </div>
       <div>
-        <h2>Reach me</h2>
+        <h3>Reach me</h3>
         <ul>
-          <li><a href="tel:19083704160">908-370-4160</a> (call or text)</li>
+          <li><a href="tel:+19083704160">908-370-4160</a> (call or text)</li>
           <li><a href="mailto:jonathan@platterivermarketing.com">jonathan@platterivermarketing.com</a></li>
           <li><a href="/claim">Send me a note</a></li>
-          <li>
-            <a class="sf-fb" href="https://www.facebook.com/share/1GYTginALE/" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.52 1.5-3.91 3.77-3.91 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.78-1.63 1.57v1.89h2.78l-.45 2.91h-2.33V22c4.78-.76 8.44-4.92 8.44-9.94z"/></svg>
-              <span>Facebook</span>
-            </a>
-          </li>
+          <li><a href="https://www.facebook.com/share/1GYTginALE/" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="/about">About me</a></li>
         </ul>
       </div>
     </div>
-    <div class="sf-legal">&copy; <span id="yr"></span> Platte River Marketing, LLC. Kearney, Nebraska.</div>
+    <p class="legal">&copy; <span data-year>2026</span> Platte River Marketing, LLC. Kearney, Nebraska.</p>
   </div>
 </footer>
-<script>(function(){var y=document.getElementById("yr");if(y)y.textContent=new Date().getFullYear();})();</script>
 
-<script>
-/* -----------------------------------------------------------------
-   Links around the site can pre-check a service, for example
-   /claim?service=websites  or  /claim?service=board&tier=promo
-   ----------------------------------------------------------------- */
-(function(){
-  var q = new URLSearchParams(location.search);
-  var service = q.get("service");
-  var tier = q.get("tier");
-  var boxes = { insider:"s-insider", board:"s-board", mailers:"s-mailers",
-                websites:"s-websites", marketing:"s-marketing", unsure:"s-unsure" };
-  var sizes = { logo:"t-logo", promo:"t-promo", spotlight:"t-spot" };
-
-  if (tier && sizes[tier]) { service = "board"; document.getElementById(sizes[tier]).checked = true; }
-  if (service && boxes[service]) document.getElementById(boxes[service]).checked = true;
-
-  /* the Online Board questions only show when that box is checked */
-  var board = document.getElementById("s-board");
-  var block = document.getElementById("board-only");
-  var first = document.getElementById("t-logo");
-  function sync(){
-    block.hidden = !board.checked;
-    first.required = board.checked;   /* a size is only required for board requests */
-    /* hidden board questions are switched off so they don't show up in the email */
-    block.querySelectorAll("input, select, textarea").forEach(function(el){ el.disabled = !board.checked; });
-  }
-  board.addEventListener("change", sync);
-  sync();
-})();
-</script>
-
+<script src="/site.js"></script>
 </body>
 </html>
